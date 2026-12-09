@@ -7,7 +7,7 @@ Full assignment: `Lab_03_The_Deadlock_Escape.md`.
 javac DeadlockEscape.java && java DeadlockEscape
 ```
 First run it AS SHIPPED (naive blocking locks) and let it hang for at
-least 10s -- capture a `jstack <pid>` thread dump as
+least 10s - capture a `jstack <pid>` thread dump as
 `deadlock_evidence.txt`. Then complete the TODOs (`tryLock` with
 timeout + randomized backoff) in `Philosopher.run()`. Success Token:
 `FIVE-PHILOSOPHERS-FED`.
